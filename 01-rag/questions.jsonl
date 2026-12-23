@@ -1,0 +1,34 @@
+{"question": "How thin can a wheel flange get before the car is defective?", "sections": ["215.103"], "answer": ["7/8"], "quick": true}
+{"question": "What length of slid flat on the tread takes a car out of service?", "sections": ["215.103"], "answer": ["2 1/2", "2.5"]}
+{"question": "Minimum rim thickness on a freight car wheel?", "sections": ["215.103"], "answer": ["11/16"]}
+{"question": "The flange looks too tall. What height is the limit?", "sections": ["215.103"], "answer": ["1 1/2", "1.5"]}
+{"question": "Grease is dripping from the seal at the end of the axle. Is the car defective?", "sections": ["215.115"], "answer": ["yes", "defective", "may not"]}
+{"question": "How deep a gouge between the wheel seats of an axle is allowed?", "sections": ["215.105"], "answer": ["1/8", "one eighth"]}
+{"question": "A crack was found in the side frame. How long before it counts as a defect?", "sections": ["215.119"], "answer": ["1/4"]}
+{"question": "How many outer springs can be broken in one spring cluster?", "sections": ["215.119"], "answer": ["more than one", "one outer spring", "only one", "one"]}
+{"question": "Total side bearing clearance limit at one end of the car", "sections": ["215.119"], "answer": ["3/4"], "quick": true}
+{"question": "What does 215.117 cover?", "sections": ["215.117"], "answer": ["adapter"]}
+{"question": "Center sill crack length limit", "sections": ["215.121"], "answer": ["6 inches", "six inches"]}
+{"question": "How close to the top of the rail can parts of the car hang?", "sections": ["215.121"], "answer": ["2 1/2", "2.5"]}
+{"question": "Knuckle is cracked on the inside pulling face, can we run it?", "sections": ["215.123"], "answer": ["may not", "no", "cannot", "defective"]}
+{"question": "Broken yoke: which rule applies?", "sections": ["215.127"], "answer": ["215.127"]}
+{"question": "End of car cushioning unit is leaking oil droplets. Defect or not?", "sections": ["215.129"], "answer": ["defect", "defective", "may not", "yes"]}
+{"question": "What words must be on the tag when we move a defective car to a repair shop?", "sections": ["215.9"], "answer": ["bad order", "home shop for repairs"], "quick": true}
+{"question": "At what age does a freight car become restricted?", "sections": ["215.203"], "answer": ["50"]}
+{"question": "Who is allowed to inspect freight cars for the railroad?", "sections": ["215.11"], "answer": ["designated", "designate"]}
+{"question": "Does a car need looking over before the train leaves?", "sections": ["215.13"], "answer": ["yes", "shall be inspected", "must be inspected", "inspected before"]}
+{"question": "How tall must the reporting mark and car number be?", "sections": ["215.301"], "answer": ["7 inches", "seven inches"]}
+{"question": "Maximum piston travel for a 12-inch stroke brake cylinder before the brake is ineffective", "sections": ["232.103"], "answer": ["10 1/2", "10.5"], "quick": true}
+{"question": "What share of the cars in a train must have working brakes for it to move?", "sections": ["232.103"], "answer": ["85"]}
+{"question": "On the shop track, what range should piston travel be in for a 10-inch cylinder?", "sections": ["232.303"], "answer": ["6 to 9", "6 and 9", "between 6"]}
+{"question": "How long can a train be off air before it needs a Class I brake test?", "sections": ["232.205"], "answer": ["24", "twenty four"], "quick": true}
+{"question": "Allowed brake pipe leakage per minute in a Class I test", "sections": ["232.205"], "answer": ["5 psi"]}
+{"question": "How far can an extended haul train go between brake tests?", "sections": ["232.213"], "answer": ["1500"]}
+{"question": "Minimum yard air pressure at the far end of the cars", "sections": ["232.217"], "answer": ["60 psi"]}
+{"question": "How often must pressure gauges used for brake testing be calibrated?", "sections": ["232.309"], "answer": ["92"], "quick": true}
+{"question": "How many sill steps does a box car with a roof hatch need, and how long is the tread?", "sections": ["231.1"], "answer": ["10"]}
+{"question": "Can we send a car with bad brakes past one repair track to reach another?", "sections": ["232.15"], "answer": ["nearest"]}
+{"question": "What is the maximum track gage on Class 4 track?", "sections": [], "answer": [], "quick": true}
+{"question": "How much does a replacement wheel set cost?", "sections": [], "answer": [], "quick": true}
+{"question": "What does restricted speed mean under GCOR rule 6.27?", "sections": [], "answer": []}
+{"question": "How many hours can a train crew work before they must rest?", "sections": [], "answer": []}

@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# RailOps exercises: downloaded or generated locally
+/models/
+/tools/
+/corpus/
+/.run/
+01-rag/out/
+02-system1/out/
+03-lora/out/
+04-forecasting/out/
