@@ -244,8 +244,9 @@ retraining a model, and you can cite it.
 
 ```bash
 ../00-setup/servers.sh stop
-rm -rf out .venv ../tools/llama.cpp-b13368
+rm -rf out/adapter .venv ../tools/llama.cpp-b13368
 hf cache rm model/HuggingFaceTB/SmolLM2-360M-Instruct      # the full-precision download
 ```
 
-Keep `out/adapter.gguf` if you plan to do the capstone: it uses your model. Your code stays in `exercises.py`.
+This keeps `out/adapter.gguf` and the data sets, because the capstone uses your model. If you skip the capstone, delete `out` too.
+Your code stays in `exercises.py`.

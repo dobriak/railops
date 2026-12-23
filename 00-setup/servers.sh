@@ -4,6 +4,7 @@
 #   embed   http://127.0.0.1:8081   turns text to vectors (01)
 #   decide  http://127.0.0.1:8082   answers with probabilities (02)
 #   extract http://127.0.0.1:8083   small model, plus your adapter once it exists (03)
+# Exercise 05 uses all four at once, about 6 GB of memory.
 # Without a name, "start" means chat and embed; "stop" and "status" mean all of them.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -17,6 +18,9 @@ BIN=tools/llama/llama-server
 CPUS=$(getconf _NPROCESSORS_ONLN)
 READ=$(( CPUS > 4 ? CPUS - 2 : CPUS ))
 THREADS=(-t "$(( CPUS > 2 ? CPUS / 2 : 1 ))" -tb "$READ")
+
+# By default llama.cpp keeps up to 8 GB of old prompts in memory, too much for a 16 GB laptop.
+CACHE=(--cache-ram 0)
 
 running() { [ -f ".run/$1.pid" ] && ps -p "$(cat ".run/$1.pid")" -o command= 2>/dev/null | grep -q llama-server; }
 healthy() { curl -sf "http://127.0.0.1:$1/health" >/dev/null 2>&1; }
@@ -50,12 +54,12 @@ status() { if running "$1" && healthy "$2"; then echo "$1: ready on port $2"; el
 run() {
   case "$1" in
     embed)  start embed 8081 -m models/embeddinggemma-2-Q8_0.gguf --embeddings -c 8192 -b 2048 -ub 2048 -np 4 ;;
-    chat)   start chat 8080 -m models/Qwen3.5-4B-Q4_K_M.gguf -c 8192 -np 1 ;;
+    chat)   start chat 8080 -m models/Qwen3.5-4B-Q4_K_M.gguf -c 8192 -np 1 "${CACHE[@]}" ;;
     decide) start decide 8082 -m models/vllm-d3-edge-Q8_0.gguf -c 4096 -b 2048 -ub 2048 -np 1 ;;
     extract)
       local adapter=${ADAPTER:-03-lora/out/adapter.gguf}
       if [ -f "$adapter" ]; then echo "extract: with adapter $adapter"; set -- --lora "$adapter"; else set --; fi
-      start extract 8083 -m models/smollm2-360m-instruct-q8_0.gguf -c 4096 -np 1 "$@" ;;
+      start extract 8083 -m models/smollm2-360m-instruct-q8_0.gguf -c 4096 -np 1 "${CACHE[@]}" "$@" ;;
   esac
 }
 port() { case "$1" in chat) echo 8080 ;; embed) echo 8081 ;; decide) echo 8082 ;; extract) echo 8083 ;; esac; }

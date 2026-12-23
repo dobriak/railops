@@ -63,6 +63,14 @@ Forecasting baselines, mean absolute error in work orders per shop per week (SHO
 - The storm surge and the detector change are in the data. Nobody should call them forecast failures.
 - The baseline table above was measured separately, so its numbers differ slightly from the exercise.
 
+## Exercise 05 talking points
+
+- `dev` shows a perfect gate, `test` doesn't. Ask for a prediction before anyone runs `test`.
+- "brg ... detector trend alert" fools both models at once. Agreement is evidence only when mistakes are independent.
+- Let people read `--always-write` output aloud. The bad sentences sound as confident as the good ones.
+- People who used our solutions in 01 to 03 can still do this one with `CAP_SOLUTIONS=1`. Results depend on each person's adapter.
+- Everyone needs about 6 GB of free memory. Check this before class.
+
 ## Limits
 
 Reports come from a fixed set of templates, so every score here is higher than real shop text would give. Component
