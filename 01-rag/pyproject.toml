@@ -10,3 +10,6 @@ dependencies = [
 
 [tool.uv]
 package = false
+# Only packages published before this date. Some laptops refuse very new packages for security, and this way
+# everyone gets the same versions.
+exclude-newer = "2026-12-10T00:00:00Z"

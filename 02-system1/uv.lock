@@ -2,6 +2,9 @@ version = 1
 revision = 3
 requires-python = ">=3.12"
 
+[options]
+exclude-newer = "2026-12-10T00:00:00Z"
+
 [[package]]
 name = "cloudpickle"
 version = "3.1.3"
